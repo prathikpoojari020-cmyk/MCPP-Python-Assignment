@@ -1,6 +1,6 @@
 # MCPP Python Assignment
 
-Name:Prathik Poojari
+Name:Pratik Poojari
 
 ISN:MT26AI022
 
